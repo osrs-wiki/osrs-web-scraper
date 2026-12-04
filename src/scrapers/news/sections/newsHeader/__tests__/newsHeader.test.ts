@@ -53,6 +53,7 @@ describe("newsHeader", () => {
       (item) => item instanceof MediaWikiTemplate && item.name === "clear"
     );
 
+    expect(tocIndex).toBeGreaterThanOrEqual(0);
     expect(tocIndex).toBeLessThan(clearIndex);
   });
 
